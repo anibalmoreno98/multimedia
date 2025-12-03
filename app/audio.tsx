@@ -7,11 +7,10 @@ const audioSource = require('../assets/audio/audio.mp3');
 
 export default function Audio() {
 
-    const player = useAudioPlayer(audioSource);
-    player.volume = 1;
-
     const [duration, setDuration] = useState(0)
     const [position, setPosition] = useState(0)
+
+    const player = useAudioPlayer(audioSource);
 
     const actions = {
         play: () => player.play(),
@@ -30,7 +29,7 @@ export default function Audio() {
 
     return (
         <View>
-            <Player actions={actions} position={position} duration={duration} />
+            <Player title="Página de audio" actions={actions} position={position} duration={duration} />
         </View>
     );
 }

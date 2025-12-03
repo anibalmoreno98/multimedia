@@ -42,6 +42,10 @@ const styles = StyleSheet.create({
     marginTop: 20,
     color: '#333333ff',
   },
+  video: {
+   width: 350,
+    height: 275,
+  }
 });
 
 export default styles;
